@@ -1,7 +1,7 @@
 {
   "canal": "beta",
-  "actualizado": "2026-10-19T22:24:19Z",
-  "protocolo_coop": 3,
+  "actualizado": "2026-12-04T23:43:29Z",
+  "protocolo_coop": 4,
   "minimo": 0,
   "descargas": {
     "mac": {
@@ -17,17 +17,17 @@
       "protocolo_coop": 3
     },
     "windows": {
-      "version": "v1.6.18",
-      "build": 220,
-      "commit": "5cc69b3",
-      "fecha": "2026-10-19T22:24:19Z",
-      "notas": "Al actualizar, los accesos directos del escritorio y del menú Inicio toman el icono nuevo.",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-220/PokeSurvivor-Beta-windows.zip",
-      "sha256": "a22bb824c55b4e89a3dfba6e62f4efe140c8533deb5a760309c6fb643f9bf964",
-      "tam": 92205604,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-220",
-      "protocolo_coop": 3,
-      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-220/PokeSurvivor-Beta-windows-instalador.exe"
+      "version": "v1.7.0",
+      "build": 233,
+      "commit": "30b9b93",
+      "fecha": "2026-12-04T23:43:29Z",
+      "notas": "v1.7.0 — ¡Gran actualización!\n• 6 biomas pulidos con nuevo arte, decoración y fauna.\n• Costa Marina renovada: trampas ocultas (Shellder, Cloyster, Tentacool, Tentacruel, Krabby), ola gigante de Gyarados que hace más daño cuanto más cerca del mar te alcanza, y Pokémon marinos y aves de ambiente.\n• Números de daño según la efectividad, con adornos del tipo.\n• Hub rediseñado y nueva pantalla de colección.\n• Gacha renovado: Poké Balls en pixel art, tirada animada y escenas por región.\n• Partida en grupo fluida de 2 a 4 jugadores sin configurar nada.\n• HUD estilo combate y textos e iconos más nítidos.\n• Los mapas aún sin terminar se desactivan temporalmente.",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-233/PokeSurvivor-Beta-windows.zip",
+      "sha256": "1d2f197352bfa1f4bfd909ae79cc6c319dfb69240cd83574a623e2165ca4697b",
+      "tam": 138551418,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-233",
+      "protocolo_coop": 4,
+      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-233/PokeSurvivor-Beta-windows-instalador.exe"
     }
   }
 }

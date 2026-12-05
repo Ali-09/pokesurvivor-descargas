@@ -1,6 +1,6 @@
 {
   "canal": "beta",
-  "actualizado": "2026-12-05T05:36:24Z",
+  "actualizado": "2026-12-05T06:52:22Z",
   "protocolo_coop": 5,
   "minimo": 0,
   "descargas": {
@@ -17,17 +17,17 @@
       "protocolo_coop": 3
     },
     "windows": {
-      "version": "v1.7.1",
-      "build": 245,
-      "commit": "cbd8e51",
-      "fecha": "2026-12-05T05:36:24Z",
-      "notas": "v1.7.1 — ¡Tienda, perfiles y movimientos renovados!\n• Nueva Tienda en el menú: skins de la semana, estelas que deja tu Pokémon al andar y el Vestidor para ponérselas a cada uno. También se ven en la partida en grupo.\n• Perfil de entrenador con foto y marcos (algunos animados), con 3 marcos nuevos a la venta cada semana. Ábrelo desde Amigos, Ranking, la sala o Misiones.\n• Ranking online compartido con la web: diario, semanal, mensual e histórico, en solitario y en grupo.\n• Eventos a mitad de partida: hordas de un tipo, hora dorada, Pokémon perdidos que rescatar y ladrones del tesoro.\n• Movimientos con el equilibrio de la web: nuevo daño en los 176 movimientos y 26 movimientos de legendarios que ahora evolucionan.\n• Barra de vida del jugador rediseñada, con la experiencia debajo y aviso cuando queda poca vida.\n• Partida en grupo más fluida con muchos Pokémon: sin congelones, saltos ni enemigos fantasma, y las megas y el Dinamax se ven en los demás jugadores.\n• Los tickets ganados se ven al volver de la partida.\n• Para jugar en grupo, todos tenéis que tener la v1.7.1.",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-245/PokeSurvivor-Beta-windows.zip",
-      "sha256": "ff7c0114482341964f69176a9bab5bcf46034480a621437a7e9888ed346f6510",
-      "tam": 151929498,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-245",
+      "version": "v1.7.2",
+      "build": 250,
+      "commit": "9e1184c",
+      "fecha": "2026-12-05T06:52:22Z",
+      "notas": "v1.7.2 — Juega en grupo con amigos de cualquier sitio\n• Ya no hace falta abrir puertos en el router: si el anfitrión no puede, la partida busca otro camino para ir directa y solo usa la conexión de respaldo si no hay manera. Menos retraso y menos tirones con amigos de otra casa.\n• Se acabó la memoria que crecía sin parar en partidas largas: el juego ya no se va poniendo lento con el tiempo.\n• Para tener la conexión directa, actualizad todos a la v1.7.2.",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-250/PokeSurvivor-Beta-windows.zip",
+      "sha256": "763b79615024d0cfc8762a59fa89ce48d41b18aa22c5ef5879ee25037f23dd99",
+      "tam": 138843278,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-250",
       "protocolo_coop": 5,
-      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-245/PokeSurvivor-Beta-windows-instalador.exe"
+      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-250/PokeSurvivor-Beta-windows-instalador.exe"
     }
   }
 }

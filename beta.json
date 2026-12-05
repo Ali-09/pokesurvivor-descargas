@@ -1,7 +1,7 @@
 {
   "canal": "beta",
-  "actualizado": "2026-12-04T23:43:29Z",
-  "protocolo_coop": 4,
+  "actualizado": "2026-12-05T05:34:16Z",
+  "protocolo_coop": 5,
   "minimo": 0,
   "descargas": {
     "mac": {
@@ -17,17 +17,17 @@
       "protocolo_coop": 3
     },
     "windows": {
-      "version": "v1.7.0",
-      "build": 233,
-      "commit": "30b9b93",
-      "fecha": "2026-12-04T23:43:29Z",
-      "notas": "v1.7.0 — ¡Gran actualización!\n• 6 biomas pulidos con nuevo arte, decoración y fauna.\n• Costa Marina renovada: trampas ocultas (Shellder, Cloyster, Tentacool, Tentacruel, Krabby), ola gigante de Gyarados que hace más daño cuanto más cerca del mar te alcanza, y Pokémon marinos y aves de ambiente.\n• Números de daño según la efectividad, con adornos del tipo.\n• Hub rediseñado y nueva pantalla de colección.\n• Gacha renovado: Poké Balls en pixel art, tirada animada y escenas por región.\n• Partida en grupo fluida de 2 a 4 jugadores sin configurar nada.\n• HUD estilo combate y textos e iconos más nítidos.\n• Los mapas aún sin terminar se desactivan temporalmente.",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-233/PokeSurvivor-Beta-windows.zip",
-      "sha256": "1d2f197352bfa1f4bfd909ae79cc6c319dfb69240cd83574a623e2165ca4697b",
-      "tam": 138551418,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-233",
-      "protocolo_coop": 4,
-      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-233/PokeSurvivor-Beta-windows-instalador.exe"
+      "version": "v1.8.0",
+      "build": 244,
+      "commit": "2646ded",
+      "fecha": "2026-12-05T05:34:16Z",
+      "notas": "v1.8.0 — ¡Tienda, perfiles y movimientos renovados!\n• Nueva Tienda en el menú: skins de la semana, estelas que deja tu Pokémon al andar y el Vestidor para ponérselas a cada uno. También se ven en la partida en grupo.\n• Perfil de entrenador con foto y marcos (algunos animados), con 3 marcos nuevos a la venta cada semana. Ábrelo desde Amigos, Ranking, la sala o Misiones.\n• Ranking online compartido con la web: diario, semanal, mensual e histórico, en solitario y en grupo.\n• Eventos a mitad de partida: hordas de un tipo, hora dorada, Pokémon perdidos que rescatar y ladrones del tesoro.\n• Movimientos con el equilibrio de la web: nuevo daño en los 176 movimientos y 26 movimientos de legendarios que ahora evolucionan.\n• Barra de vida del jugador rediseñada, con la experiencia debajo y aviso cuando queda poca vida.\n• Partida en grupo más fluida con muchos Pokémon: sin congelones, saltos ni enemigos fantasma, y las megas y el Dinamax se ven en los demás jugadores.\n• Los tickets ganados se ven al volver de la partida.\n• Para jugar en grupo, todos tenéis que tener la v1.8.0.",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-244/PokeSurvivor-Beta-windows.zip",
+      "sha256": "ca47543678d11e6a020f9203584088117ec906b60cd894f4e74566393b7e8b01",
+      "tam": 151929967,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-244",
+      "protocolo_coop": 5,
+      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-244/PokeSurvivor-Beta-windows-instalador.exe"
     }
   }
 }

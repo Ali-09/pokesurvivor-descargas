@@ -1,6 +1,6 @@
 {
   "canal": "beta",
-  "actualizado": "2026-12-05T17:51:52Z",
+  "actualizado": "2026-12-06T23:53:48Z",
   "protocolo_coop": 5,
   "minimo": 0,
   "descargas": {
@@ -17,17 +17,17 @@
       "protocolo_coop": 3
     },
     "windows": {
-      "version": "v1.7.3",
-      "build": 260,
-      "commit": "bf98d94",
-      "fecha": "2026-12-05T17:51:52Z",
-      "notas": "v1.7.3 — Lanzallamas nuevo, perfiles y ayuda cuando algo falla\n• Lanzallamas rediseñado en pixel art: un chorro de fuego con volumen y sombra, fogonazo al salir y un final que se rompe en llamas. Los Pokémon alcanzados se ven chamuscados.\n• Perfiles rediseñados, y ya no se cierran al abrir uno con datos raros.\n• Nuevo aviso de actualización.\n• La casilla de la habilidad ya no parpadea cuando no hay enemigos cerca.\n• En grupo por la nube, los Pokémon que salen de tu vista ya no se quedan quietos y transparentes. En la sala se ve si vais «Directo» o «Por la nube».\n• Si algo falla: Ajustes › Acerca de › «Abrir carpeta» y envíanos los archivos .log de esa carpeta.",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-260/PokeSurvivor-Beta-windows.zip",
-      "sha256": "0802766169c2b93dfabd0b1f6bdaebd955cc44cde4914aadfd58806729dec3b2",
-      "tam": 151995288,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-260",
+      "version": "v1.7.4",
+      "build": 267,
+      "commit": "57e3169",
+      "fecha": "2026-12-06T23:53:48Z",
+      "notas": "v1.7.4 — Grupo más claro y sombras nuevas\n• Como invitado, los Pokémon que derrota tu compañero ahora caen a la vista en vez de quedarse como siluetas transparentes y esfumarse, y ya no cruzan la pantalla de golpe.\n• Mientras alguien elige carta, objeto o vínculo, una burbuja lo protege de los enemigos durante un rato; al volver tiene un instante de invulnerabilidad.\n• Botón «Seguir jugando» rediseñado.\n• Las sombras tienen la forma de cada Pokémon y toman el color del suelo de cada mapa.",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-267/PokeSurvivor-Beta-windows.zip",
+      "sha256": "b3869c1a92374a7f6ad6e3724cc5b5ae561b08a9eb5e89d0f3e592e97eaaa859",
+      "tam": 138859213,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-267",
       "protocolo_coop": 5,
-      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-260/PokeSurvivor-Beta-windows-instalador.exe"
+      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-267/PokeSurvivor-Beta-windows-instalador.exe"
     }
   }
 }

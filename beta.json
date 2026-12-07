@@ -1,6 +1,6 @@
 {
   "canal": "beta",
-  "actualizado": "2026-12-07T05:37:32Z",
+  "actualizado": "2026-12-07T05:39:34Z",
   "protocolo_coop": 5,
   "minimo": 0,
   "descargas": {
@@ -17,17 +17,17 @@
       "protocolo_coop": 3
     },
     "windows": {
-      "version": "v1.7.4",
-      "build": 274,
-      "commit": "98bd897",
-      "fecha": "2026-12-07T05:37:32Z",
+      "version": "v1.7.5",
+      "build": 275,
+      "commit": "a5d1002",
+      "fecha": "2026-12-07T05:39:34Z",
       "notas": "v1.7.5 — Ranking que guarda y pantalla nueva\n• Tus partidas vuelven a entrar en el ranking online: antes el servidor las rechazaba todas.\n• Pantalla de ranking rediseñada: podio en tarjetas de oro, plata y bronce con tus Pokémon en grande, filas con lo cerca que estás del primero y una barra con lo que te falta para subir un puesto.\n• Ya no aparece un aviso de error de conexión falso en las partidas en grupo por relé.\n• Algo menos de memoria en partidas largas.",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-274/PokeSurvivor-Beta-windows.zip",
-      "sha256": "a7735388cb75b28c39de8bb99b70ecc668faa428962a568a415986a9212eeb47",
-      "tam": 138869904,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-274",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-275/PokeSurvivor-Beta-windows.zip",
+      "sha256": "ba5e09ba97f090684331345cb8b4a227e9668f241088784179dec31dd764632e",
+      "tam": 138869087,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-275",
       "protocolo_coop": 5,
-      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-274/PokeSurvivor-Beta-windows-instalador.exe"
+      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-275/PokeSurvivor-Beta-windows-instalador.exe"
     }
   }
 }

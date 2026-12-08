@@ -1,7 +1,7 @@
 {
   "canal": "beta",
-  "actualizado": "2026-12-07T19:28:29Z",
-  "protocolo_coop": 5,
+  "actualizado": "2026-12-08T23:43:08Z",
+  "protocolo_coop": 6,
   "minimo": 0,
   "descargas": {
     "mac": {
@@ -17,17 +17,17 @@
       "protocolo_coop": 3
     },
     "windows": {
-      "version": "v1.7.6",
-      "build": 294,
-      "commit": "5906920",
-      "fecha": "2026-12-07T19:28:29Z",
-      "notas": "v1.7.6 — Cinco biomas nuevos y colección en la Gacha\n• Cinco biomas nuevos en la rotación: Pantano Tenebroso, Central Eléctrica, Cementerio Sombrío, Valle de Cerezos y Cima Celeste, cada uno con sus Pokémon, trampas y sorpresas.\n• La fuente de cura tiene un diseño propio en cada bioma.\n• Gacha: nuevo botón «Ver faltantes» con todos los Pokémon de la región; ves cuáles tienes, cuáles te faltan y su rareza (también con mando).\n• Curarse se nota más: número verde con su propio estilo y una animación sobre el Pokémon, también en tus compañeros de grupo.\n• En grupo, los enemigos ya no se teletransportan mientras alguien elige.",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-294/PokeSurvivor-Beta-windows.zip",
-      "sha256": "2efa59cbf0e73d5b8c88b3036e3d86a36e7e92517ac5b996511a5a14bca256a1",
-      "tam": 139230270,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-294",
-      "protocolo_coop": 5,
-      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-294/PokeSurvivor-Beta-windows-instalador.exe"
+      "version": "v1.7.7",
+      "build": 330,
+      "commit": "6cc3ad4",
+      "fecha": "2026-12-08T23:43:08Z",
+      "notas": "v1.7.7 — Cráter Primigenio y el jefe final del minuto 20\n• Nuevo bioma: Cráter Primigenio, con trampas propias y tablillas de Regidrago. Acércate a una y sale Regidrago lanzando Cometa Draco; al irse deja un cristal que te da Danza Dragón.\n• Ya están los 12 biomas, y cada partida los recorre en un orden distinto (el mismo para todo el grupo).\n• La partida dura 20 minutos: marea final a las 18:00 y jefe final a las 20:00.\n• Jefe final: Arceus en la Sala del Origen o Eternatus en la Cima de la Torre, cada uno con su llegada y sus fases. Eternatus te encierra con él y llama a Pokémon Gigamax.\n• Los jefes se presentan con una ficha al empezar, y su vida tiene un diseño nuevo.\n• Subir de nivel y encontrar objetos ahora se elige con cartas verticales que muestran qué mejora cada una y tus huecos libres.\n• Arreglado: Día Soleado, Danza Lluvia y Tormenta Arena cerraban la partida.\n• Los movimientos de apoyo (Protección, Reflejo, climas…) cuentan para el tope de 2, y los ataques a distancia usan la pose de disparo.\n• El reloj pasa a una muesca arriba al centro.\n• Para jugar en grupo, todos necesitáis la v1.7.7.",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-330/PokeSurvivor-Beta-windows.zip",
+      "sha256": "1e2adbd08274fa51806d9ad0f3ccb5f9ff6bb72a47cd8e67bf0520757edf1b75",
+      "tam": 166092541,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-330",
+      "protocolo_coop": 6,
+      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-330/PokeSurvivor-Beta-windows-instalador.exe"
     }
   }
 }

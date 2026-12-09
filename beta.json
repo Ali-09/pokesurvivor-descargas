@@ -1,7 +1,7 @@
 {
   "canal": "beta",
-  "actualizado": "2026-12-08T23:43:08Z",
-  "protocolo_coop": 6,
+  "actualizado": "2026-12-09T05:34:44Z",
+  "protocolo_coop": 7,
   "minimo": 0,
   "descargas": {
     "mac": {
@@ -17,17 +17,17 @@
       "protocolo_coop": 3
     },
     "windows": {
-      "version": "v1.7.7",
-      "build": 330,
-      "commit": "6cc3ad4",
-      "fecha": "2026-12-08T23:43:08Z",
-      "notas": "v1.7.7 — Cráter Primigenio y el jefe final del minuto 20\n• Nuevo bioma: Cráter Primigenio, con trampas propias y tablillas de Regidrago. Acércate a una y sale Regidrago lanzando Cometa Draco; al irse deja un cristal que te da Danza Dragón.\n• Ya están los 12 biomas, y cada partida los recorre en un orden distinto (el mismo para todo el grupo).\n• La partida dura 20 minutos: marea final a las 18:00 y jefe final a las 20:00.\n• Jefe final: Arceus en la Sala del Origen o Eternatus en la Cima de la Torre, cada uno con su llegada y sus fases. Eternatus te encierra con él y llama a Pokémon Gigamax.\n• Los jefes se presentan con una ficha al empezar, y su vida tiene un diseño nuevo.\n• Subir de nivel y encontrar objetos ahora se elige con cartas verticales que muestran qué mejora cada una y tus huecos libres.\n• Arreglado: Día Soleado, Danza Lluvia y Tormenta Arena cerraban la partida.\n• Los movimientos de apoyo (Protección, Reflejo, climas…) cuentan para el tope de 2, y los ataques a distancia usan la pose de disparo.\n• El reloj pasa a una muesca arriba al centro.\n• Para jugar en grupo, todos necesitáis la v1.7.7.",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-330/PokeSurvivor-Beta-windows.zip",
-      "sha256": "1e2adbd08274fa51806d9ad0f3ccb5f9ff6bb72a47cd8e67bf0520757edf1b75",
-      "tam": 166092541,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-330",
-      "protocolo_coop": 6,
-      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-330/PokeSurvivor-Beta-windows-instalador.exe"
+      "version": "v1.7.8",
+      "build": 356,
+      "commit": "c78004b",
+      "fecha": "2026-12-09T05:34:44Z",
+      "notas": "v1.7.8 — Social renovado y versus en el coliseo\n• Amigos rediseñado en dos columnas: invita a tus amigos a tu partida, únete a la suya o entra como invitado, y quita amigos con confirmación.\n• Sala de grupo nueva: cada jugador sale en un estandarte con su foto, título, récord y el paisaje de la región de su Pokémon. Los invitados marcan «Estoy listo» y el anfitrión puede expulsar.\n• «Cambiar Pokémon» sin salir de la sala.\n• Ranking renovado: tarjeta «Tu puesto», botón «Ir a mi puesto», selector de Pokémon con miniaturas y control completo con mando.\n• El versus se juega en un coliseo propio, con marcador, K.O. a cámara lenta, pantalla de resultado y revancha.\n• Las grietas llevan al legendario a la arena de su tipo, donde lanza su ataque firma con aviso en el suelo. El portal es ahora un aro dorado.\n• Dificultad más pareja: se acabó el muro de los minutos 4 a 9, la curva sube hasta la marea final y un Pokémon salvaje normal ya no te quita más del 40 % de la vida de un golpe.\n• Para jugar en grupo, todos necesitáis la v1.7.8.",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-356/PokeSurvivor-Beta-windows.zip",
+      "sha256": "f749581a3576b8ff5c6b721c12996426f59c1156451783d4e70fe6e18b69aff2",
+      "tam": 140358414,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-356",
+      "protocolo_coop": 7,
+      "instalador": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-356/PokeSurvivor-Beta-windows-instalador.exe"
     }
   }
 }

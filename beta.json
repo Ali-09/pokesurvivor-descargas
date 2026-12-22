@@ -1,20 +1,20 @@
 {
   "canal": "beta",
-  "actualizado": "2026-12-09T05:34:44Z",
-  "protocolo_coop": 7,
+  "actualizado": "2026-12-22T21:38:58Z",
+  "protocolo_coop": 8,
   "minimo": 0,
   "descargas": {
     "mac": {
-      "version": "v1.6.18",
-      "build": 215,
-      "commit": "bb4fd94",
-      "fecha": "2026-10-19T21:16:36Z",
-      "notas": "Windows: ahora con instalador .exe",
-      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-215/PokeSurvivor-Beta-mac.zip",
-      "sha256": "68719b46e856462c69144962b953eaf3224c677590ffe33c4edbb0214e6671fa",
-      "tam": 93789556,
-      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-215",
-      "protocolo_coop": 3
+      "version": "v1.7.9",
+      "build": 556,
+      "commit": "ef13dc4",
+      "fecha": "2026-12-22T21:38:58Z",
+      "notas": "v1.7.9 — Jefes finales, estados y ataques nuevos\n• Jefes finales nuevos en el minuto 20: Rayquaza, Mewtwo y Mew, Kyurem, Zygarde, Necrozma, Lugia, Ho-Oh y Koraidon y Miraidon, cada uno con su arena, su llegada y sus fases. Eternatus y Arceus, rediseñados.\n• Todos los ataques de los jefes avisan y se pueden esquivar andando, también pegado a ellos.\n• Estados como en los juegos (quemado, paralizado, dormido, confuso…), para ti y para los salvajes.\n• Ataques y habilidades redibujados en pixel art, y todos hacen lo que dice su ficha.\n• Mega Evolución con botón y Dinamax rehecho.\n• Mucho más fluido con hordas grandes.\n• Arreglado: el ranking no guardaba marcas, y algunos cierres en partidas y duelos.\n• Para jugar en grupo, todos necesitáis la v1.7.9.",
+      "url": "https://github.com/Ali-09/pokesurvivor-descargas/releases/download/beta-556/PokeSurvivor-Beta-mac.zip",
+      "sha256": "27e99beaa79f0893dedb0deba4336f27a9c18aac98a1517b8f06f6b007396e59",
+      "tam": 151788572,
+      "pagina": "https://github.com/Ali-09/pokesurvivor-descargas/releases/tag/beta-556",
+      "protocolo_coop": 8
     },
     "windows": {
       "version": "v1.7.8",
